@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dawei Chi — Game Design &amp; Development Portfolio</title>
+  <meta name="description" content="Five games by Dawei Chi, from team projects at Drexel University to solo browser games. Watch gameplay, play the games or open the 45-page portfolio.">
+  <meta name="theme-color" content="#08232e">
+  <meta property="og:title" content="Dawei Chi — Game Design &amp; Development Portfolio">
+  <meta property="og:description" content="Five games, from Drexel team projects to solo browser games.">
+  <meta property="og:image" content="https://reagle2076.github.io/img/og.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/pad.svg">
+  <link rel="preload" as="image" href="img/hero.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="0" height="0"><defs>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M5 4a1 1 0 0 1 1.5-.86l13.4 8a1 1 0 0 1 0 1.72l-13.4 8A1 1 0 0 1 5 20Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 4v16M18 4v16" stroke-width="5" stroke-linecap="butt"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.58.1.8-.25.8-.56v-2.23c-3.23.7-3.91-1.37-3.91-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.7.08-.7.08-.7 1.16.08 1.78 1.19 1.78 1.19 1.03 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.57-.29-5.27-1.28-5.27-5.72 0-1.26.45-2.3 1.19-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.2 11.2 0 0 1 5.84 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.08a4.5 4.5 0 0 1 1.19 3.12c0 4.45-2.71 5.42-5.28 5.71.41.36.78 1.06.78 2.14v3.25c0 .31.2.67.8.56A11.55 11.55 0 0 0 12 .7Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m6 18 12-12M6 6h12v12"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke-width="1"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><path d="M6 3h12v5c0 9-12 9-12 0ZM6 5H2c0 5 2 7 6 7m10-7h4c0 5-2 7-6 7M12 15v4m-5 2h10"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0Q13 11 24 12Q13 13 12 24Q11 13 0 12Q11 11 12 0Z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  </defs></svg>
+  <a class="skip" href="#projects">Skip to games</a>
+  <header id="top" class="hero">
+    <div class="art">
+      <img src="img/hero.jpg" alt="The Rainbow Guild crew and egg-carrying robots race past a sleeping dragon as a bird and a space courier fly overhead." fetchpriority="high" width="1491" height="1055">
+      <div class="breeze" aria-hidden="true"></div>
+      <div class="hotspots" role="navigation" aria-label="Explore the cover illustration">
+        <a href="#rainbow-guild" aria-label="Jump to Rainbow Guild" style="--x:72%;--y:57%"><span>Rainbow Guild <svg aria-hidden="true" class="i i-next"><use href="#i-next"/></svg></span></a>
+        <a href="#egg-rescue-squad" aria-label="Jump to Egg Rescue Squad" style="--x:22%;--y:76%"><span>Egg Rescue Squad <svg aria-hidden="true" class="i i-next"><use href="#i-next"/></svg></span></a>
+        <a href="#natures-grave" aria-label="Jump to Nature's Grave" style="--x:10%;--y:39%"><span>Nature's Grave <svg aria-hidden="true" class="i i-next"><use href="#i-next"/></svg></span></a>
+        <a href="#the-void-above" aria-label="Jump to The Void Above" style="--x:89%;--y:45%"><span>The Void Above <svg aria-hidden="true" class="i i-next"><use href="#i-next"/></svg></span></a>
+        <a href="#lucid-flight" aria-label="Jump to Lucid Flight" style="--x:37%;--y:46%"><span>Lucid Flight <svg aria-hidden="true" class="i i-next"><use href="#i-next"/></svg></span></a>
+      </div>
+    </div>
+    <nav class="topnav" aria-label="Main">
+      <a class="brand" href="#projects"><img src="img/pad.svg" width="54" height="44" alt="">Games <svg aria-hidden="true" class="i i-down"><use href="#i-down"/></svg></a>
+      <div class="quick">
+        <a aria-label="GitHub" href="https://github.com/Reagle2076" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-github"><use href="#i-github"/></svg><span>GitHub</span></a>
+        <a class="open-pdf" href="Dawei_Chi_Game_Portfolio.pdf" target="_blank" rel="noopener">Portfolio PDF <svg aria-hidden="true" class="i i-arrow"><use href="#i-arrow"/></svg></a>
+      </div>
+    </nav>
+    <div class="identity">
+      <p class="eyebrow">Game Design &amp; Development</p>
+      <h1><span>Dawei Chi</span></h1>
+      <p class="degree">B.S. in Computer Science (Game Production)<b aria-hidden="true"> · </b><span>Drexel University</span></p>
+    </div>
+    <button class="explore" type="button" aria-haspopup="dialog"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg>Watch gameplay <span>0:30</span></button>
+  </header>
+  <main>
+    <section id="projects" aria-labelledby="galleryTitle">
+      <h2 class="sr" id="galleryTitle">Games</h2>
+      <nav class="rail" aria-label="Jump to a game">
+        <div class="rail-inner">
+          <a class="home" href="#top" aria-label="Back to cover"><img src="img/pad.svg" width="44" height="35" alt=""></a>
+          <a class="tab" href="#rainbow-guild" aria-label="Rainbow Guild" style="--icon:url(img/icons/rainbow-guild.webp);--accent:#ffca50"><span class="portrait"></span><span class="tab-name">Rainbow Guild</span></a>
+          <a class="tab" href="#egg-rescue-squad" aria-label="Egg Rescue Squad" style="--icon:url(img/icons/egg-rescue-squad.webp);--accent:#ffb45c"><span class="portrait"></span><span class="tab-name">Egg Rescue Squad</span></a>
+          <a class="tab" href="#natures-grave" aria-label="Nature's Grave" style="--icon:url(img/icons/natures-grave.webp);--accent:#97eda3"><span class="portrait"></span><span class="tab-name">Nature's Grave</span></a>
+          <a class="tab" href="#the-void-above" aria-label="The Void Above" style="--icon:url(img/icons/the-void-above.webp);--accent:#73d5ff"><span class="portrait"></span><span class="tab-name">The Void Above</span></a>
+          <a class="tab" href="#lucid-flight" aria-label="Lucid Flight" style="--icon:url(img/icons/lucid-flight.webp);--accent:#d2adff"><span class="portrait"></span><span class="tab-name">Lucid Flight</span></a>
+          <a class="railpdf" href="Dawei_Chi_Game_Portfolio.pdf" target="_blank" rel="noopener" aria-label="Open portfolio PDF"><svg aria-hidden="true" class="i i-pdf"><use href="#i-pdf"/></svg><span>PDF</span></a>
+        </div>
+      </nav>
+      <article id="rainbow-guild" aria-labelledby="game1" class="world " style="--pos:0%;--focus:41%;--accent:#ffca50;--base:#07292c;--glow:#126458">
+        <div class="scene" aria-hidden="true"></div>
+        <div class="stage">
+          <div class="heading">
+            <div class="meta"><span class="no">01</span><svg aria-hidden="true" class="i i-spark"><use href="#i-spark"/></svg>Solo project <span>·</span> 2026</div>
+            <h3 id="game1">Rainbow Guild <small lang="zh-Hans">彩虹团</small></h3>
+            <p class="genre">3D browser auto-battler</p>
+          </div>
+          <div class="screen" role="group" aria-label="Rainbow Guild gameplay">
+            <div class="capture">
+              <video loop autoplay muted playsinline preload="none" loading="lazy" disablepictureinpicture poster="media/rainbow-guild.jpg" data-file="media/rainbow-guild.mp4" data-hd="media/hd/rainbow-guild.mp4" aria-label="A panda and a duck fight on a grassy field before the view pulls back to show both teams."></video>
+              <div class="controls">
+                <button class="toggle" type="button" aria-label="Play preview"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg><svg aria-hidden="true" class="i i-pause"><use href="#i-pause"/></svg></button>
+                <button class="expand" type="button" aria-label="Enlarge Rainbow Guild gameplay" aria-haspopup="dialog"><svg aria-hidden="true" class="i i-expand"><use href="#i-expand"/></svg></button>
+              </div>
+              <div class="elapsed" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="details">
+            <p class="description">Choose who to hire and who to target as your best fighters raise their fees.</p>
+            <p class="role"><strong>Game Designer &amp; Director</strong> <span>·</span> Hiring system and eight fighters</p>
+            <p class="tools">Built with GPT-6.3 Astra.</p>
+            <div class="links">
+              <a class="primary" href="https://reagle2076.github.io/rainbow-guild/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg>Play in browser</a>
+              <a class="" href="https://youtu.be/jfUbYaJBnus" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-film"><use href="#i-film"/></svg>Trailer</a>
+              <a href="https://github.com/Reagle2076/rainbow-guild" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-github"><use href="#i-github"/></svg>GitHub</a>
+              <a class="page" href="Dawei_Chi_Game_Portfolio.pdf#page=3" target="_blank" rel="noopener">PDF · p. 3 <svg aria-hidden="true" class="i i-arrow"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article id="egg-rescue-squad" aria-labelledby="game2" class="world mirror" style="--pos:25%;--focus:74%;--accent:#ffb45c;--base:#261411;--glow:#85401b">
+        <div class="scene" aria-hidden="true"></div>
+        <div class="stage">
+          <div class="heading">
+            <div class="meta"><span class="no">02</span><svg aria-hidden="true" class="i i-spark"><use href="#i-spark"/></svg>Solo project <span>·</span> 2026</div>
+            <h3 id="game2">Egg Rescue Squad</h3>
+            <p class="genre">2D stealth game</p>
+          </div>
+          <div class="screen" role="group" aria-label="Egg Rescue Squad gameplay">
+            <div class="capture">
+              <video loop autoplay muted playsinline preload="none" loading="lazy" disablepictureinpicture poster="media/egg-rescue-squad.jpg" data-file="media/egg-rescue-squad.mp4" data-hd="media/hd/egg-rescue-squad.mp4" aria-label="A team of robots carries eggs across lava bridges while dodging a dragon’s fire."></video>
+              <div class="controls">
+                <button class="toggle" type="button" aria-label="Play preview"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg><svg aria-hidden="true" class="i i-pause"><use href="#i-pause"/></svg></button>
+                <button class="expand" type="button" aria-label="Enlarge Egg Rescue Squad gameplay" aria-haspopup="dialog"><svg aria-hidden="true" class="i i-expand"><use href="#i-expand"/></svg></button>
+              </div>
+              <div class="elapsed" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="details">
+            <p class="description">Sneak past sleeping dragons and hatch rescued eggs to grow your squad from 2 bots to 18.</p>
+            <p class="role"><strong>Game Designer &amp; Director</strong> <span>·</span> Designed and tested 7 versions</p>
+            <p class="tools">Built with Gemini 4 Neon, Claude Opus 5.5 and GPT-6.3.</p>
+            <div class="links">
+              <a class="primary" href="https://reagle2076.github.io/egg-rescue-squad/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg>Play in browser</a>
+              <a class="" href="https://youtu.be/MDy91keavBo" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-film"><use href="#i-film"/></svg>Trailer</a>
+              <a href="https://github.com/Reagle2076/egg-rescue-squad" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-github"><use href="#i-github"/></svg>GitHub</a>
+              <a class="page" href="Dawei_Chi_Game_Portfolio.pdf#page=11" target="_blank" rel="noopener">PDF · p. 11 <svg aria-hidden="true" class="i i-arrow"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article id="natures-grave" aria-labelledby="game3" class="world " style="--pos:50%;--focus:50%;--accent:#97eda3;--base:#101c20;--glow:#3c564b">
+        <div class="scene" aria-hidden="true"></div>
+        <div class="stage">
+          <div class="heading">
+            <div class="meta"><span class="no">03</span><svg aria-hidden="true" class="i i-spark"><use href="#i-spark"/></svg>Unity · Senior project <span>·</span> 2021–22</div>
+            <h3 id="game3">Nature's Grave</h3>
+            <p class="genre">2D top-down action game</p>
+          </div>
+          <div class="screen" role="group" aria-label="Nature's Grave gameplay">
+            <div class="capture">
+              <video loop autoplay muted playsinline preload="none" loading="lazy" disablepictureinpicture poster="media/natures-grave.jpg" data-file="media/natures-grave.mp4" data-hd="media/hd/natures-grave.mp4" aria-label="The nature spirit takes damage in combat as the HUD shows a delayed health drain."></video>
+              <div class="controls">
+                <button class="toggle" type="button" aria-label="Play preview"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg><svg aria-hidden="true" class="i i-pause"><use href="#i-pause"/></svg></button>
+                <button class="expand" type="button" aria-label="Enlarge Nature's Grave gameplay" aria-haspopup="dialog"><svg aria-hidden="true" class="i i-expand"><use href="#i-expand"/></svg></button>
+              </div>
+              <div class="elapsed" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="details">
+            <p class="description">Play as a nature spirit and fight through blighted monsters to bring a dead world back to life.</p>
+            <p class="role"><strong>UI/UX Developer</strong> <span>·</span> Seven menus, the HUD and key rebinding</p>
+            <p class="award"><svg aria-hidden="true" class="i i-award"><use href="#i-award"/></svg><span>2nd Place, Gaming Category — Drexel CCI Senior Project Showcase 2021–22</span></p>
+            <div class="links">
+              <a class="primary" href="https://hab79.itch.io/natures-grave" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg>Play on itch.io</a>
+              <a class="" href="https://youtu.be/5EvClqt6AeY" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-film"><use href="#i-film"/></svg>Trailer</a>
+              <a href="https://github.com/Reagle2076/Natures-Grave" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-github"><use href="#i-github"/></svg>GitHub</a>
+              <a class="page" href="Dawei_Chi_Game_Portfolio.pdf#page=19" target="_blank" rel="noopener">PDF · p. 19 <svg aria-hidden="true" class="i i-arrow"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article id="the-void-above" aria-labelledby="game4" class="world mirror" style="--pos:75%;--focus:39%;--accent:#73d5ff;--base:#081833;--glow:#124e88">
+        <div class="scene" aria-hidden="true"></div>
+        <div class="stage">
+          <div class="heading">
+            <div class="meta"><span class="no">04</span><svg aria-hidden="true" class="i i-spark"><use href="#i-spark"/></svg>Unity · 10-person team <span>·</span> 2021</div>
+            <h3 id="game4">The Void Above</h3>
+            <p class="genre">3D third-person sci-fi action-adventure</p>
+          </div>
+          <div class="screen" role="group" aria-label="The Void Above gameplay">
+            <div class="capture">
+              <video loop autoplay muted playsinline preload="none" loading="lazy" disablepictureinpicture poster="media/the-void-above.jpg" data-file="media/the-void-above.mp4" data-hd="media/hd/the-void-above.mp4" aria-label="The space courier accelerates through a glowing portal and out into an asteroid field."></video>
+              <div class="controls">
+                <button class="toggle" type="button" aria-label="Play preview"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg><svg aria-hidden="true" class="i i-pause"><use href="#i-pause"/></svg></button>
+                <button class="expand" type="button" aria-label="Enlarge The Void Above gameplay" aria-haspopup="dialog"><svg aria-hidden="true" class="i i-expand"><use href="#i-expand"/></svg></button>
+              </div>
+              <div class="elapsed" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="details">
+            <p class="description">Deliver a package through asteroid fields, using thrusters and dashes to shake off enemy interceptors.</p>
+            <p class="role"><strong>Gameplay Programmer</strong> <span>·</span> Enemy AI and combat feedback</p>
+            
+            <div class="links">
+              <a class="primary" href="https://ahnafnafee.itch.io/thevoidabove" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg>Play on itch.io</a>
+              <a class="" href="https://youtu.be/yDqHfcRXDhk" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-film"><use href="#i-film"/></svg>Trailer</a>
+              <a href="https://github.com/Reagle2076/The-Void-Above" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-github"><use href="#i-github"/></svg>GitHub</a>
+              <a class="page" href="Dawei_Chi_Game_Portfolio.pdf#page=28" target="_blank" rel="noopener">PDF · p. 28 <svg aria-hidden="true" class="i i-arrow"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article id="lucid-flight" aria-labelledby="game5" class="world " style="--pos:100%;--focus:29%;--accent:#d2adff;--base:#180f2d;--glow:#573487">
+        <div class="scene" aria-hidden="true"></div>
+        <div class="stage">
+          <div class="heading">
+            <div class="meta"><span class="no">05</span><svg aria-hidden="true" class="i i-spark"><use href="#i-spark"/></svg>Unity · 6-person team <span>·</span> 2020</div>
+            <h3 id="game5">Lucid Flight</h3>
+            <p class="genre">2D side-scrolling roguelite</p>
+          </div>
+          <div class="screen" role="group" aria-label="Lucid Flight gameplay">
+            <div class="capture">
+              <video loop autoplay muted playsinline preload="none" loading="lazy" disablepictureinpicture poster="media/lucid-flight.jpg" data-file="media/lucid-flight.mp4" data-hd="media/hd/lucid-flight.mp4" aria-label="Jacob jumps between platforms as the Bird Boss swoops down to attack."></video>
+              <div class="controls">
+                <button class="toggle" type="button" aria-label="Play preview"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg><svg aria-hidden="true" class="i i-pause"><use href="#i-pause"/></svg></button>
+                <button class="expand" type="button" aria-label="Enlarge Lucid Flight gameplay" aria-haspopup="dialog"><svg aria-hidden="true" class="i i-expand"><use href="#i-expand"/></svg></button>
+              </div>
+              <div class="elapsed" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div class="details">
+            <p class="description">Defeat the bosses that embody Jacob’s fears of heights and darkness to escape his nightmare.</p>
+            <p class="role"><strong>Gameplay Programmer</strong> <span>·</span> Bird Boss and player controller</p>
+            
+            <div class="links">
+              
+              <a class="primary" href="https://youtu.be/yJJBldHnrrw" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-film"><use href="#i-film"/></svg>Trailer</a>
+              <a href="https://github.com/Reagle2076/Lucid-Flight" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-github"><use href="#i-github"/></svg>GitHub</a>
+              <a class="page" href="Dawei_Chi_Game_Portfolio.pdf#page=37" target="_blank" rel="noopener">PDF · p. 37 <svg aria-hidden="true" class="i i-arrow"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="book" aria-labelledby="pdf-title">
+      <div class="book-inner">
+        <a href="Dawei_Chi_Game_Portfolio.pdf" target="_blank" rel="noopener" class="pages" aria-label="Open full portfolio">
+          <img width="640" height="453" loading="lazy" src="img/book.jpg" alt="Dawei Chi’s illustrated portfolio cover">
+        </a>
+        <div class="book-copy">
+          <p class="meta">5 games <svg aria-hidden="true" class="i i-spark"><use href="#i-spark"/></svg> 45 pages</p>
+          <h2 id="pdf-title">Full portfolio</h2>
+          <p>Game systems, design decisions and development work across all five projects.</p>
+          <div class="links">
+            <a class="primary" download="Dawei_Chi_Game_Portfolio.pdf" target="_blank" rel="noopener" href="Dawei_Chi_Game_Portfolio.pdf"><svg aria-hidden="true" class="i i-download"><use href="#i-download"/></svg>Download PDF <small>17 MB</small></a>
+            <a href="Dawei_Chi_Game_Portfolio.pdf" target="_blank" rel="noopener">Open PDF <svg aria-hidden="true" class="i i-arrow"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div>© 2026 Dawei Chi</div>
+    <a aria-label="github.com/Reagle2076" href="https://github.com/Reagle2076" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="i i-github"><use href="#i-github"/></svg><span>github.com/Reagle2076</span></a>
+    <a href="#top">Back to top <svg aria-hidden="true" class="i i-up"><use href="#i-up"/></svg></a>
+  </footer>
+  <dialog aria-labelledby="viewer-label">
+    <div class="viewer">
+      <div class="viewer-head"><div class="credit"><h2 id="viewer-label" aria-live="polite">Gameplay</h2><p></p></div>
+        <a class="direct" href="#projects">View project <svg aria-hidden="true" class="i i-down"><use href="#i-down"/></svg></a>
+        <button type="button" aria-label="Close preview" autofocus><svg aria-hidden="true" class="i i-close"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="wide-screen capture">
+        <video playsinline muted preload="none" disablepictureinpicture></video>
+        <div class="controls">
+          <button type="button" class="sound" aria-label="Mute gameplay" hidden>
+            <svg aria-hidden="true" class="i" viewBox="0 0 24 24">
+              <path d="M3 9h4l5-4v14l-5-4H3z"/>
+              <path class="waves" d="M15.5 9a4.5 4.5 0 0 1 0 6M18.5 6a8.5 8.5 0 0 1 0 12"/>
+              <path class="cross" d="m16 9 6 6m0-6-6 6"/>
+            </svg>
+          </button>
+          <button type="button" class="toggle" aria-label="Pause preview"><svg aria-hidden="true" class="i i-play"><use href="#i-play"/></svg><svg aria-hidden="true" class="i i-pause"><use href="#i-pause"/></svg></button>
+        </div>
+        <div class="elapsed" aria-hidden="true"></div>
+      </div>
+      <div class="viewer-nav">
+        <button type="button" aria-label="Previous game"><svg aria-hidden="true" class="i i-prev"><use href="#i-prev"/></svg>Previous</button>
+        <div class="reel-index"></div>
+        <button type="button" aria-label="Next game">Next<svg aria-hidden="true" class="i i-next"><use href="#i-next"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
